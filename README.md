@@ -1,0 +1,3 @@
+Line Following Robot Project built with an Arduino Nano, 8-channel infrared line tracking sensor, and N20 geared motors. The robot is designed to detect and follow lines accurately while maintaining stable movement and responsive control. Through this project, I gained hands-on experience with embedded systems, sensor processing, motor driving, and robotics fundamentals.
+
+For the programming part, I used and customized the source code from the “XE DÒ LINE - MCR” project instead of developing the algorithm entirely from scratch. This approach helped me better understand practical line-following algorithms and adapt the code to match my own hardware setup and project requirements.
